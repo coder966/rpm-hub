@@ -1,5 +1,5 @@
 Name:          jetbrains-toolbox
-Version:       3.9.2.89815
+Version:       3.10.0.90010
 Release:       1%{?dist}
 Summary:       JetBrains Toolbox App
 License:       Commercial
@@ -46,6 +46,9 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{SOURCE1}
 /opt/%{name}/*
 
 %changelog
+* Wed Dec 02 2026 RPM Bot <rpm-bot@coder966.net> - 3.10.0.90010
+- Update to 3.10.0.90010
+
 * Tue Nov 24 2026 RPM Bot <rpm-bot@coder966.net> - 3.9.2.89815
 - Update to 3.9.2.89815
 
