@@ -1,5 +1,5 @@
 Name:          postman
-Version:       12.42.1
+Version:       12.42.2
 Release:       1%{?dist}
 Summary:       Postman
 License:       Commercial
@@ -62,6 +62,9 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{SOURCE1}
 
 
 %changelog
+* Tue Dec 22 2026 RPM Bot <rpm-bot@coder966.net> - 12.42.2
+- Update to 12.42.2
+
 * Mon Dec 21 2026 RPM Bot <rpm-bot@coder966.net> - 12.42.1
 - Update to 12.42.1
 
